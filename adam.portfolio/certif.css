@@ -1,0 +1,101 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+html{
+    scroll-behavior: smooth;
+}
+:root {
+    --mauve: #800079;
+    --bleu: #4619c4;
+    --gris: gray;
+    --noir: #1e1922;
+    --border: rgb(201, 201, 201);
+    --blanc: #fbfbf4;
+    --def: #9c5898cc;
+    --gris-fond: rgba(243, 243, 243, 0.845);
+    --cursive: "Great Vibes", cursive;
+    --title: "Playfair Display", serif;
+    --text: "Quicksand", sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    background: var(--blanc);
+    justify-content: center;
+}
+.container{
+    width: 90%;
+    margin: 3rem 6rem;
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 30px 80px;
+    align-items: center;
+}
+header h1{
+    color: var(--mauve);
+    font-family: var(--cursive);
+    &::after{
+        content: '';
+        display: block;
+        height: 4px;
+        width: 140px;
+        margin-top: 5px;
+        background: linear-gradient(to right, var(--gris), var(--def));
+    }
+}
+header h1 span{
+    font-size: 14px;
+    color: var(--def);
+    font-family: var(--text);
+}
+header a button{
+    padding: 8px 22px;
+    font-size: 17px;
+    font-family: var(--text);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(24px);
+    background: linear-gradient(to  right, var(--bleu), var(--mauve));
+    border-radius: 18px;
+    color: var(--blanc);
+    cursor: pointer;
+    transition: ease .3s;
+    font-weight: bold;
+    letter-spacing: 1px;
+    &:hover{
+        transform: scale(1.1);
+    }
+}
+.certif-container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.certif-container img{
+    justify-self: center;
+    width: 100%;
+    max-height: 70vh;
+    border: 2px solid var(--mauve);
+}
+@media screen and (max-width:700px) {
+    .container{
+        margin: 20px 10px;
+        padding: 0;
+    }
+    header{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="image/logo.AN.png">
+    <title>Mes Cértifications</title>
+    <link rel="stylesheet" href="certif.css">
+</head>
+<body>
+
+
+    <div class="container">
+    <header>
+        <h1>Mes Cértificats <span>(Divers Disciplines)</span></h1>
+        <a href="./index.html"><button>retour</button></a>
+    </header>
+
+    <div class="certif-container">
+        <div>
+            <a href="image/coursera certif.jpeg" target="_blank" id="coursera">
+                <img src="image/coursera certif.jpeg" alt="certificat">
+            </a>
+        </div>
+
+        <div>
+            <a href="image/IA.jpeg" target="_blank" id="IA">
+                <img src="image/IA.jpeg" alt="certificat">
+            </a>
+        </div>
+
+        <div>
+            <a href="image/IA1.jpeg" target="_blank" id="IA1">
+                <img src="image/IA1.jpeg" alt="IA">
+            </a>
+        </div>
+
+        <div>
+            <a href="image/ITm1.jpeg" target="_blank" id="nesih">
+                <img src="image/ITM1.jpeg" alt="calligraphie">
+            </a>
+        </div>
+
+        <div>
+            <a href="image/ITM2.jpeg" target="_blank" id="nesih1">
+               <img src="image/ITM2.jpeg" alt="calligraphie">
+            </a>
+        </div>
+
+        <div>
+            <a href="image/FATIH hc.jpeg" target="_blank" id="fatih">
+                <img src="image/FATIH hc.jpeg" alt="certificat">
+            </a>
+        </div>
+
+        <div>
+            <a href="image/tomer.jpeg" target="_blank" id="tomer">
+                <img src="image/tomer.jpeg" alt="tomerC1">
+            </a>
+        </div>
+    </div>
+    </div>
+
+ <script>
+    /* =============================================
+   ANIMATION FADE-IN — PAGE CERTIFICATS
+============================================= */
+
+// 1. Sélectionner tous les divs dans .certif-container
+const certifCards = document.querySelectorAll('.certif-container div');
+
+// 2. Style initial — invisible et décalé vers le bas
+certifCards.forEach((card, index) => {
+    card.style.opacity = '0';
+    card.style.transform = 'translateY(40px)';
+    card.style.transition = `opacity 0.6s ease ${index * 0.15}s, transform 0.6s ease ${index * 0.15}s`;
+});
+
+// 3. Observer — déclenche l'animation quand chaque card est visible
+const certifObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+            certifObserver.unobserve(entry.target); // ne se répète pas
+        }
+    });
+}, {
+    threshold: 0.1 // déclenche dès que 10% est visible
+});
+
+// 4. Observer chaque card individuellement
+certifCards.forEach(card => certifObserver.observe(card));
+ </script>
+    
+</body>
+</html>

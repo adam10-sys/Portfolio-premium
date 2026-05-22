@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Adam Niang — Développeur Front-End basé à Istanbul">
+    <title>PORTFOLIO — Adam Niang</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="image/logo.AN.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <script src="index.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <a href="index.html" class="logo">PORT<span>folio</span></a>
+        <div class="nav-bar">
+            <div class="nav-links">
+                <ul>
+                    <li><a href="#accueil" class="active">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#projets">Projets</a></li>
+                    <li><a href="#competences">Compétences</a></li>
+                    <li><a href="#certification">Certifications</a></li>
+                    <li><a href="#langues">Langues</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-social">
+                <a href="https://github.com/adam10-sys" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://instagram.com/adam_niang_" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/905318585280" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <img src="image/menu-burger.svg" alt="menu" class="menu-burger">
+    </header>
+
+    <!-- ===== MAIN ===== -->
+    <main>
+
+        <!-- SECTION 1 — HÉRO -->
+        <section class="section1" id="accueil">
+            <img src="image/me1.png" alt="Adam Niang" class="hero">
+            <div class="presentation">
+                <div class="presentation-name">
+                    <p>Salut, Je suis</p>
+                    <p>Adam Niang</p>
+                    <div class="metier">
+                        <div class="metier-liste">
+                            <span>Développeur Front-End</span>
+                            <span>Responsive Designer</span>
+                            <span>Cloud Engineer</span>
+                            <span>UI / UX Designer</span>
+                            <span>Développeur Front-End</span> <!-- répété pour boucle fluide -->
+                        </div>
+                    </div>
+                </div>
+                <div class="presentation-desc">
+                    <p>Je crée des expériences <span>digitales élégantes</span> et <span>performantes</span>,
+                    en combinant <span>design moderne</span> et <span>technologies innovantes</span>.</p>
+                </div>
+                <div class="presentation-btn">
+                    <a href="#projets"><button class="btn1">Voir mes projets</button></a>
+                    <a href="#contact"><button class="btn2"><span>Me contacter</span></button></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2 — À PROPOS -->
+        <section class="section2 fade-in" id="about">
+            <h2>À propos</h2>
+            <div class="section-desc">
+                <p>Créateur de solutions digitales innovantes</p>
+            </div>
+            <div class="section-explain">
+                <p>Développeur front-end passionné basé à Istanbul, spécialisé dans les technologies modernes comme React, JavaScript et les interfaces élégantes.</p>
+                <p>Mon approche combine rigueur technique et sens esthétique pour livrer des produits qui allient performance, élégance et expérience utilisateur optimale.</p>
+            </div>
+            <div class="stat">
+                <div class="stat-desc">
+                    <p class="stat-number">50+</p>
+                    <p class="stat-name">Projets réalisés</p>
+                </div>
+                <div class="stat-desc">
+                    <p class="stat-number">13+</p>
+                    <p class="stat-name">Clients satisfaits</p>
+                </div>
+                <div class="stat-desc">
+                    <p class="stat-number">4+</p>
+                    <p class="stat-name">Années d'expérience</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION ÉDUCATION -->
+        <section class="education fade-in" id="education">
+            <h2>Éducation</h2>
+            <div class="educ-list">
+                <div class="educ-card">
+                    <div class="educ-header">
+                        <div class="educ-left">
+                            <h4>B.Sc Theology</h4>
+                            <p>Marmara University</p>
+                        </div>
+                        <div class="educ-right">
+                            <p>2022 – Présent</p>
+                            <p>Istanbul, Turquie</p>
+                        </div>
+                    </div>
+                    <p class="quote">GPA: 2.87/4.0 — Uluslararası İlahiyat</p>
+                </div>
+                <div class="educ-card">
+                    <div class="educ-header">
+                        <div class="educ-left">
+                            <h4>Web Development</h4>
+                            <p>COURSERA <span>(John Hopkins University)</span></p>
+                        </div>
+                        <div class="educ-right">
+                            <p>2024 – Présent</p>
+                            <p>Istanbul <span>(online)</span></p>
+                        </div>
+                    </div>
+                    <p class="quote">HTML, CSS & JavaScript — <span>89/100</span></p>
+                </div>
+                <div class="educ-card">
+                    <div class="educ-header">
+                        <div class="educ-left">
+                            <h4>Dev For Beginners</h4>
+                            <p>GRAFIKART</p>
+                        </div>
+                        <div class="educ-right">
+                            <p>2023 – 2026</p>
+                            <p>Istanbul <span>(online)</span></p>
+                        </div>
+                    </div>
+                    <p class="quote">JavaScript, NodeJs & React — <span>Junior degree</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3 — PROJETS -->
+        <section class="section3 fade-in" id="projets">
+            <h2>Mes Projets</h2>
+            <div class="section-desc">
+                <p>Une sélection de travaux dont je suis fier</p>
+            </div>
+            <a href="https://github.com/adam10-sys" target="_blank" class="voir">Voir tous les projets sur GitHub</a>
+            <div class="projet-container">
+
+                <div class="projet-card">
+                    <div class="projet-image">
+                        <img src="icone/panier.svg" alt="e-commerce">
+                    </div>
+                    <div class="projet-title">
+                        <h3>Plateforme E-commerce Premium</h3>
+                    </div>
+                    <div class="projet-desc">
+                        <p>Site e-commerce avec système de paiement sécurisé, gestion de stock en temps réel et interface admin complète.</p>
+                    </div>
+                    <div class="projet-lang">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <div class="projet-btn">
+                        <a href="https://github.com/adam10-sys" target="_blank"><button><span>Voir le projet</span></button></a>
+                    </div>
+                </div>
+
+                <div class="projet-card">
+                    <div class="projet-image">
+                        <img src="icone/dashboard.svg" alt="dashboard">
+                    </div>
+                    <div class="projet-title">
+                        <h3>Dashboard Analytics</h3>
+                    </div>
+                    <div class="projet-desc">
+                        <p>Application de visualisation de données avec tableaux de bord interactifs et reporting en temps réel.</p>
+                    </div>
+                    <div class="projet-lang">
+                        <span>Vue.js</span>
+                        <span>Angular</span>
+                        <span>D3.js</span>
+                    </div>
+                    <div class="projet-btn">
+                        <a href="https://github.com/adam10-sys" target="_blank"><button><span>Voir le projet</span></button></a>
+                    </div>
+                </div>
+
+                <div class="projet-card">
+                    <div class="projet-image">
+                        <img src="icone/app.svg" alt="fitness">
+                    </div>
+                    <div class="projet-title">
+                        <h3>Application Mobile Fitness</h3>
+                    </div>
+                    <div class="projet-desc">
+                        <p>Application de suivi d'activité physique avec personnalisation de programmes et synchronisation wearables.</p>
+                    </div>
+                    <div class="projet-lang">
+                        <span>React Native</span>
+                        <span>Firebase</span>
+                        <span>API REST</span>
+                    </div>
+                    <div class="projet-btn">
+                        <a href="https://github.com/adam10-sys" target="_blank"><button><span>Voir le projet</span></button></a>
+                    </div>
+                </div>
+
+                <div class="projet-card">
+                    <div class="projet-image">
+                        <img src="icone/pemcil.svg" alt="calliart">
+                    </div>
+                    <div class="projet-title">
+                        <h3>Portfolio Calliart</h3>
+                    </div>
+                    <div class="projet-desc">
+                        <p>Site Web pour mettre en avant les œuvres de calligraphie arabe de mon ami.</p>
+                    </div>
+                    <div class="projet-lang">
+                        <span>HTML</span>
+                        <span>Tailwind</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="projet-btn">
+                        <a href="https://github.com/adam10-sys" target="_blank"><button><span>Voir le projet</span></button></a>
+                    </div>
+                </div>
+
+                <div class="projet-card">
+                    <div class="projet-image">
+                        <img src="icone/lang.svg" alt="langues">
+                    </div>
+                    <div class="projet-title">
+                        <h3>Plateforme Learning</h3>
+                    </div>
+                    <div class="projet-desc">
+                        <p>Plateforme d'interactions pour ceux qui veulent améliorer ou apprendre une nouvelle langue.</p>
+                    </div>
+                    <div class="projet-lang">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Firebase</span>
+                    </div>
+                    <div class="projet-btn">
+                        <a href="https://github.com/adam10-sys" target="_blank"><button><span>Voir le projet</span></button></a>
+                    </div>
+                </div>
+
+                <div class="projet-card">
+                    <div class="projet-image">
+                        <img src="icone/education.svg" alt="learn trick">
+                    </div>
+                    <div class="projet-title">
+                        <h3>Learn Trick</h3>
+                    </div>
+                    <div class="projet-desc">
+                        <p>Site Web pour permettre aux étudiants de bien planifier leurs cours et révisions.</p>
+                    </div>
+                    <div class="projet-lang">
+                        <span>Vue.js</span>
+                        <span>D3.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <div class="projet-btn">
+                        <a href="https://github.com/adam10-sys" target="_blank"><button><span>Voir le projet</span></button></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 4 — COMPÉTENCES TECHNIQUES -->
+        <section class="section4 fade-in" id="competences">
+            <div class="title"><h2>Compétences techniques</h2></div>
+            <div class="section-desc">
+                <p>Un aperçu de mon expertise technique et des technologies que j'utilise.</p>
+            </div>
+            <div class="skill-container">
+                <div class="skill-card">
+                    <h4 class="skill-title">Front-End Development</h4>
+                    <div class="skill-lang">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h4 class="skill-title">UI / UX</h4>
+                    <div class="skill-lang">
+                        <span>Figma</span><span>Vite</span><span>MDN</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h4 class="skill-title">Responsive Design</h4>
+                    <div class="skill-lang">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h4 class="skill-title">Testing & Quality</h4>
+                    <div class="skill-lang">
+                        <span>Vue</span><span>Fetch</span><span>DevTools</span><span>JSON</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION PROGRESSION -->
+        <section class="section-skill fade-in">
+            <div class="title"><h2>Ma Progression</h2></div>
+            <div class="skill-container1">
+                <div class="skill">
+                    <div class="skill-header">
+                        <div class="skill-name">Développement Frontend</div>
+                        <div class="skill-number">95%</div>
+                    </div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="95"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <div class="skill-name">Développement Backend</div>
+                        <div class="skill-number">90%</div>
+                    </div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <div class="skill-name">DevOps & Cloud</div>
+                        <div class="skill-number">85%</div>
+                    </div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <div class="skill-name">UI/UX Design</div>
+                        <div class="skill-number">80%</div>
+                    </div>
+                    <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                </div>
+            </div>
+
+            <!-- AUTRES COMPÉTENCES -->
+            <div class="other">
+                <h2>Autres Compétences</h2>
+                <div class="section-desc">
+                    <p>En parallèle de mes études, j'ai suivi des disciplines qui me passionnent depuis tout petit.</p>
+                </div>
+                <div class="other-skill-contain">
+                    <div class="other-card">
+                        <h3>Husnu Hat</h3>
+                        <div class="keys"><span>Nesih</span><span>Rik'a</span><span>Diwani</span></div>
+                        <a href="../certif.html#nesih" target="_blank">Voir le certificat</a>
+                    </div>
+                    <div class="other-card">
+                        <h3 class="lang-icon">Polyglotte</h3>
+                        <div class="keys"><span>Français</span><span>Turc</span><span>Arabe</span><span>Anglais</span></div>
+                        <a href="./certif.html#tomer" target="_blank">Voir le certificat</a>
+                    </div>
+                    <div class="other-card">
+                        <h3 class="sport-icon">Sport Guy</h3>
+                        <div class="keys"><span>Fitness</span><span>Karaté</span><span>Football</span></div>
+                        <a href="../certif.html#ITM2" target="_blank">Voir le certificat</a>
+                    </div>
+                    <div class="other-card">
+                        <h3 class="sanat-icon">Sanat</h3>
+                        <div class="keys"><span>Géométrique</span><span>Aquarelle</span><span>Teshib</span></div>
+                        <a href="../certif.html#fatih" target="_blank">Voir le certificat</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5 — CERTIFICATIONS -->
+        <section class="section5 fade-in" id="certification">
+            <h2>Mes Certifications</h2>
+            <div class="section-desc">
+                <p>Apprentissage continu et développement professionnel à travers des formations structurées.</p>
+            </div>
+            <div class="certif-card-contain">
+                <div class="certif-card">
+                    <h5>JavaScript & React Bootcamp</h5>
+                    <div class="course">Coursera — 2025</div>
+                    <div class="id"><span class="id-c">Identifiant du certificat</span><p>UC-12345678</p></div>
+                    <div class="certif-lang"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+                    <a href="../certif.html#coursera" target="_blank">Vérifier le certificat</a>
+                </div>
+                <div class="certif-card">
+                    <h5>Web for Juniors</h5>
+                    <div class="course">42 Istanbul — 2024</div>
+                    <div class="id"><span class="id-c">Identifiant du certificat</span><p>UC-12345678</p></div>
+                    <div class="certif-lang"><span>HTML</span><span>CSS</span><span>React</span><span>Tailwind</span></div>
+                    <a href="../certif.html#IA" target="_blank">Vérifier le certificat</a>
+                </div>
+                <div class="certif-card">
+                    <h5>HTML, CSS & JavaScript</h5>
+                    <div class="course">GRAFIKART — 2022</div>
+                    <div class="id"><span class="id-c">Identifiant du certificat</span><p>UC-12345678</p></div>
+                    <div class="certif-lang"><span>Angular</span><span>NodeJs</span><span>React</span></div>
+                    <a href="../certif.html#IA1" target="_blank">Vérifier le certificat</a>
+                </div>
+                <div class="certif-card">
+                    <h5>JavaScript & TypeScript</h5>
+                    <div class="course">FromScratch — 2025</div>
+                    <div class="id"><span class="id-c">Identifiant du certificat</span><p>UC-12345678</p></div>
+                    <div class="certif-lang"><span>JavaScript</span><span>TypeScript</span></div>
+                    <a href="../certif.html#IA" target="_blank">Vérifier le certificat</a>
+                </div>
+            </div>
+            <p class="last-p">Toutes les certifications peuvent être vérifiées via leurs plateformes respectives.</p>
+        </section>
+
+        <!-- SECTION 6 — LANGUES -->
+        <section class="section6 fade-in" id="langues">
+            <div class="section-title">
+                <h2>Langues</h2>
+            </div>
+            <div class="lang-card-contain">
+                <div class="lang-card">
+                    <div class="lang-head"><p>Français</p><p>Natif</p></div>
+                    <div class="lang-bar"><div class="bar" data-width="98"></div></div>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-head"><p>Anglais</p><p>C1</p></div>
+                    <div class="lang-bar"><div class="bar" data-width="85"></div></div>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-head"><p>Arabe</p><p>C2</p></div>
+                    <div class="lang-bar"><div class="bar" data-width="90"></div></div>
+                </div>
+                <div class="lang-card">
+                    <div class="lang-head"><p>Turc</p><p>C2</p></div>
+                    <div class="lang-bar"><div class="bar" data-width="90"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7 — CONTACT -->
+        <section class="section7 fade-in" id="contact">
+            <h2>Me contacter</h2>
+            <div class="section-desc"><p>Travaillons Ensemble</p></div>
+            <div class="section-explain">
+                <p>Vous avez un projet en tête ? Vous recherchez un freelance ou une équipe de développement ? Je serais ravi d'échanger avec vous ! 🚀</p>
+            </div>
+            <div class="contact-contain">
+                <div class="contact-links">
+                    <h4>Let's connect</h4>
+                    <div class="social-links">
+                        <a href="mailto:adamamosala6@gmail.com"><i class="fa-regular fa-envelope"></i>adam6@gmail.com</a>
+                        <a href="https://github.com/adam10-sys" target="_blank"><i class="fab fa-github"></i>Github</a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i>LinkedIn</a>
+                    </div>
+                    <div class="contact-btn">
+                        <button>Télécharger le CV</button>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <input type="text" placeholder="Votre nom">
+                    <input type="text" placeholder="Sujet">
+                    <input type="email" placeholder="Votre email" required>
+                    <textarea name="message" id="message" placeholder="Votre message"></textarea>
+                    <div class="form-btn">
+                        <button type="submit"><span>Envoyer le message</span></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>&copy; 2026 Adam Mohammad Niang. Build with heart and code.</p>
+    </footer>
+
+</body>
+</html>
